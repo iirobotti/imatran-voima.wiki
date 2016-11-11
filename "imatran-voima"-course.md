@@ -22,7 +22,7 @@ http://www.hobbytronics.co.uk/ds18b20-arduino
 
 Liitä Dallas lämpötila-anturi Arduinolle kuvan mukaisesti: lisäksi kytke signaalijohdin DQ 4,7 kΩ vastuksen avulla Arduinon +5 volttiin.
 
-https://camo.githubusercontent.com/9e17b1dec840fb45f3d52be001b58e2d01b9556d/687474703a2f2f6661726d392e737461746963666c69636b722e636f6d2f383739362f33303031303730373431315f346636383062653037625f622e6a7067
+<img src="https://camo.githubusercontent.com/9e17b1dec840fb45f3d52be001b58e2d01b9556d/687474703a2f2f6661726d392e737461746963666c69636b722e636f6d2f383739362f33303031303730373431315f346636383062653037625f622e6a7067">
 
 ```
 //  This Arduino sketch reads DS18B20 "1-Wire" digital
