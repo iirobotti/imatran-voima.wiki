@@ -7,7 +7,8 @@ Teacher: Iiro Tujula, iiro@kasityokoulurobotti.fi
 
 #2. First sensors
 
-#X. 8 leds
+#X. Arduino basics: led w/blink
+#X. Arduino basics: 8 leds w/separate blink (two versions of code)
 #X. Arduino codes: FOR
 https://www.arduino.cc/en/Reference/For
 https://www.arduino.cc/en/Tutorial/ForLoopIteration (knight rider)
