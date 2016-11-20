@@ -7,6 +7,11 @@ Teacher: Iiro Tujula, iiro@kasityokoulurobotti.fi
 
 #2. First sensors
 
+#X. 8 leds
+#X. Arduino codes: FOR
+https://www.arduino.cc/en/Reference/For
+https://www.arduino.cc/en/Tutorial/ForLoopIteration (knight rider)
+
 #X. Dallas temperature sensor
 Dallas lämpötila-anturi on edullinen sensori, jossa on VCC, GND sekä signaalijohdin. Dallas lämpötila-anturi antaa lukeman suoraa Celsius asteina (toiminta-alue n.-45 - +125 C astetta). Ohjeita ja testikykentöjä Arduinolle löytyy runsaasti, mm. osoitteista:
 
