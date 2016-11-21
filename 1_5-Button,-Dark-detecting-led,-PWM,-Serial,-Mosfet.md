@@ -15,3 +15,15 @@ If/else, For, (brightness <= 0 || brightness >= 255), Boolean jne.
 Sound
 
 Dc-motor, servo, h-bridge
+
+```
+//PWM
+int ledPin = 9;    
+
+void setup() {
+}
+
+void loop() {
+    analogWrite(ledPin, 5); //PWM frequency 0-255 (square wave)
+}
+```
