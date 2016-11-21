@@ -2,11 +2,11 @@
 
 ###Led on
 ````
-void setup() {
-  pinMode(13, OUTPUT); //
+void setup() { //setup for Arduino´s pinouts. "starting the engine"
+  pinMode(13, OUTPUT); 
 }
 
-void loop() {
+void loop() { //what to do with Arduino? "driving the car"
   digitalWrite(13, HIGH);   
 }
 ```
@@ -14,7 +14,7 @@ void loop() {
 ###Led blink ver.1.
 ````
 void setup() {
-  pinMode(13, OUTPUT); //
+  pinMode(13, OUTPUT); 
 }
 
 void loop() {
