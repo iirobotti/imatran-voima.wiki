@@ -10,6 +10,15 @@ Assignment for the course is to produce:
 
 
 
+Orienting stuff:
+https://vimeo.com/20412632
+
+http://www.loloysosaku.com/sound-sculptures/motors/
+
+http://www.aec.at/center/en/2014/09/02/food-simulator/
+
+
+
 
 
 
