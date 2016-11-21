@@ -10,12 +10,22 @@ Assignment for the course is to produce:
 
 
 
-Orienting stuff:
+Orientating stuff:
+
 https://vimeo.com/20412632
 
 http://www.loloysosaku.com/sound-sculptures/motors/
 
 http://www.aec.at/center/en/2014/09/02/food-simulator/
+
+https://www.youtube.com/watch?v=tCUE8sa0z4I (5:36)
+
+http://noratapper.net/portfolio/hiillos/
+
+http://www.niklasroy.com/project/142/roboter_reiniger
+
+https://www.facebook.com/5000m2/videos/1663433377255712/
+
 
 
 
