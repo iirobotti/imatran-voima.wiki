@@ -9,6 +9,6 @@ http://www.kouluelektroniikka.fi/vastus.html
 <img src="https://s18.postimg.org/pcyay2xbt/konkka.jpg">
 
 
-###
-Check out! Simple tech
+###Check out! 
+Simple tech e-wearables
 http://www.meggrant.com/see-thru-me.html
