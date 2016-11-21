@@ -9,4 +9,4 @@ http://www.kouluelektroniikka.fi/vastus.html
 ###Dark detectin led circuit
 <img src="http://i1.wp.com/cdn.makezine.com/uploads/2014/10/wp20_schematic_w_circle-transistor.png?resize=1024%2C599">
 
-<img src="https://postimg.org/image/z5dnjysrr/">
+<img src="https://postimg.org/image/z5dnjysrr">
