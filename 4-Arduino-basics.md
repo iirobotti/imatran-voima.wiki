@@ -1,5 +1,4 @@
-<a href='https://postimg.org/image/vjkc1ht25/' target='_blank'><img src='https://s22.postimg.org/vjkc1ht25/led_basics_bb.jpg' border='0' alt='postimage'/></a>
-
+[url=https://postimg.org/image/vjkc1ht25/][img]https://s22.postimg.org/y0w38rcyp/led_basics_bb.jpg[/img][/url][url=https://postimage.org/]image upload no size limit[/url]
 
 ###Led on
 ````
