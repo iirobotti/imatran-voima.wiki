@@ -16,6 +16,8 @@ Sound
 
 Dc-motor, servo, h-bridge
 
+Relay
+
 ```
 //PWM
 int ledPin = 9;    
