@@ -7,7 +7,7 @@ http://www.kouluelektroniikka.fi/vastus.html
 <a href='https://postimg.org/image/h9cubwqln/' target='_blank'><img src='https://s17.postimg.org/vsjzdbjqn/protoboard_basics_bb.jpg' border='0' alt='protoboard basics_bb'/><br /><a target='_blank' href='https://postimage.org/'></a><br /><br />
 
 ### DC motor polarity
-<img src="https://postimg.org/image/8i9ml1gg5/">
+<img src="https://s18.postimg.org/60xvdrwjt/paristo_bb.jpg">
 
 ### Light detecting motor
 <img src="https://s22.postimg.org/c4azos5xt/light_detect_motor.jpg">
