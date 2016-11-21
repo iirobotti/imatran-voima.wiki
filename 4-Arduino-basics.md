@@ -21,8 +21,9 @@
   6 Analogue IN pins (pins 0-5)
   
 
+### Arduino IDE (software)
 
-<img src="https://s16.postimg.org/ng8207red/led_basics_bb.jpg">
+<img src="https://s12.postimg.org/b9r3t738d/led_basics_bb.jpg">
 
 ###Led on
 ````
