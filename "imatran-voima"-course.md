@@ -12,6 +12,8 @@ Assignment for the course is to produce:
 
 Orientating stuff:
 
+Hans Rosenström - http://www.hs.fi/kulttuuri/a1477101022134
+
 https://vimeo.com/20412632
 
 http://www.loloysosaku.com/sound-sculptures/motors/
