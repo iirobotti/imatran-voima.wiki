@@ -1,15 +1,23 @@
 ### Arduino microcontroller
+
   Open Software/Hardware
+
   Prototyping platform
+
   Interaction design and physical computing
   
-<img src:"https://cdn.instructables.com/F6R/IPAP/HQF9H5IO/F6RIPAPHQF9H5IO.MEDIUM.jpg">
+<img src="https://cdn.instructables.com/F6R/IPAP/HQF9H5IO/F6RIPAPHQF9H5IO.MEDIUM.jpg">
 
   5V/3.3V (can be powered via usb-port or external powersupply i.e. batteries)
+
   ATMega328 chip as "the brain/post office"
+
   14 Digital IN/OUT pins (pins 0-13)
+
     Max. current 30mA
+
   6 Analogue OUT pins (pins 3,5,6,9,10,11)
+
   6 Analogue IN pins (pins 0-5)
   
 
