@@ -7,3 +7,7 @@
 66-67
 
 68-69
+
+
++Arduino:
+If/else, For, (brightness <= 0 || brightness >= 255), Boolean jne.
