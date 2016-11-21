@@ -18,7 +18,11 @@
 
   6 Analogue OUT pins (pins 3,5,6,9,10,11)
 
+    analogWrite values from 0-255
+
   6 Analogue IN pins (pins 0-5)
+
+    analogRead values from 0-1023
   
 
 ### Arduino IDE (software)
