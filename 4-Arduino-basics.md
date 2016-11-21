@@ -23,6 +23,10 @@
 
 ### Arduino IDE (software)
 
+<img src="https://upload.wikimedia.org/wikipedia/en/d/d9/Arduino_1.0_IDE,_Ubuntu_11.10.png">
+
+
+### Connecting with protoboard and electronical actuators
 <img src="https://s12.postimg.org/b9r3t738d/led_basics_bb.jpg">
 
 ###Led on
