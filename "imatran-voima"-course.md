@@ -1,14 +1,20 @@
 Welcome to the imatran-voima wiki!
 
-GitWiki shows all important stuff during the course at Saimaan AMK
+GitHubWiki shows all important stuff during the course at Saimaan AMK
 
-Teacher: Iiro Tujula, iiro@kasityokoulurobotti.fi
-#1. Getting to know the basics
+Teacher: Iiro Tujula, iiro@kasityokoulurobotti.fi, 0505450454
 
-#2. First sensors
+##Interaction/Vuorovaikutus
 
-#X. Arduino basics: led w/blink
-#X. Arduino basics: 8 leds w/separate blink (two versions of code)
+##During the course you will learn basics of working with electronics. You´ll get familiar with electronical/technological ##nvironment. Goal is to gain **technological fluency**.
+
+
+
+
+
+
+
+
 #X. Arduino codes: FOR
 https://www.arduino.cc/en/Reference/For
 https://www.arduino.cc/en/Tutorial/ForLoopIteration (knight rider)
