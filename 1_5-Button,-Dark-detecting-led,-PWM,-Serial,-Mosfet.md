@@ -11,3 +11,7 @@
 
 +Arduino:
 If/else, For, (brightness <= 0 || brightness >= 255), Boolean jne.
+
+Sound
+
+Dc-motor, servo, h-bridge
