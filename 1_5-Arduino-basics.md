@@ -100,3 +100,35 @@ void blink() { //function for blink is declared here
   delay(1000);
 }
 ```
+
+### Code setup w Function and Variable
+```
+//VARIABLE
+const int led =  10;
+
+void setup() {
+  pinMode(led, OUTPUT); 
+}
+
+void loop() {
+blink(); //call for fuction
+delay(1000);
+blink2();
+delay(1000);
+}
+
+//FUNCTION
+void blink() { //function for blink is declared here
+  digitalWrite(led, HIGH);  
+  delay(1000);              
+  digitalWrite(led, LOW);    
+  delay(1000);
+}
+
+void blink2() {
+  digitalWrite(led, HIGH);  
+  delay(500);              
+  digitalWrite(led, LOW);    
+  delay(500);
+}
+```
