@@ -6,15 +6,15 @@ if (digitalRead(2) == HIGH  && digitalRead(3) == HIGH) { // read two switches
 
 ```
 
-```
 True if either operand is true, e.g.
 
+is true if either x or y is greater than 0.
+
+```
 if (x > 0 || y > 0) {
   // ...
 } 
 ```
-
-is true if either x or y is greater than 0.
 
 
 ```
