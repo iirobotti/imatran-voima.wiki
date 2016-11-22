@@ -18,3 +18,4 @@ Connect two transistor-based circuits to work with same power supply (3V). Find 
 ###Assignment
 
 Create vibrating robot by only using wire + given electronic devices. Motor should be removable.
+
