@@ -12,6 +12,8 @@ Assignment for the course is to produce:
 
 Orientating stuff:
 
+https://www.youtube.com/watch?v=xV8mMUh4BWc
+
 Hans Rosenström - http://www.hs.fi/kulttuuri/a1477101022134
 
 https://vimeo.com/20412632
