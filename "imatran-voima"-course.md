@@ -8,12 +8,19 @@
 - One final prototype piece (jewelry, installation, sculpture, display... etc) to present on friday. No need to get too fancy. Create rather simple technological piece, that _you_ understand, than anything too complicated. 
 - One plan of new piece (idea of what to reach, what is the piece about, which materials/components to use, where to find parts... etc). 
 
+
+
+
+
 ###Technology constitutes background for our lives and shape our experiences.
 
 Douglas Rushkoff:
 Coding as engineering
 Coding as liberal arts
 Code as culture
+
+
+
 
 
 ###Orientating stuff:
