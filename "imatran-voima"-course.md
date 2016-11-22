@@ -11,11 +11,11 @@
 
 Douglas Rushkoff:
 
-Coding as engineering -> Technology as engineering
+Coding as engineering -> _Technology_ as engineering
 
-Coding as liberal arts -> Technology as liberal arts
+Coding as liberal arts -> _Technology_ as liberal arts
 
-Code as culture -> Technology as culture
+Code as culture -> _Technology_ as culture
 
 
 
