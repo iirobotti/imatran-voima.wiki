@@ -30,7 +30,7 @@ else{
 
 >###Assignment: Change the code so that led blinks when button is pressed
 
-###Pushbutton + fading light
+###Fading light
 
 ```
 int led = 10;
@@ -41,13 +41,48 @@ pinMode(led, OUTPUT);
 }
 
 void loop() {
-for (fading = 0; fading <=255; fading+1){
+for (fading = 0; fading <=255; fading+1){ //++?
+  analogWrite(led, fading);
+  delay(10);
+}
+for (fading = 255; fading > 0; fading-1){ //--?
+ analogWrite(led, fading);
+ delay(10); 
+}
+}
+```
+
+###Pushbutton + fading light
+
+```
+
+int led = 10;
+int button = 7;
+int buttonstate = 0; //arvo 0 aluksi muuttujalle joka mittaa buttonin arvoa
+int fading = 0; //variable for fading led
+
+void setup() {
+  pinMode(led, OUTPUT);
+  pinMode(button, INPUT);
+
+}
+
+void loop() {
+  buttonstate = digitalRead(button); //luetaan komennolla digitalRead button pinnin (7) arvo ja maaritellaan sen olevan muuttujan arvo.
+
+if(buttonstate == HIGH){ //jos buttonstate arvo osoittautuu olevan HIGH, sytytetaan valo
+ for (fading = 0; fading <=255; fading+1){
   analogWrite(led, fading);
   delay(10);
 }
 for (fading = 255; fading > 0; fading-1){
  analogWrite(led, fading);
  delay(10); 
+} 
 }
+else{
+ digitalWrite(led, LOW); 
+}
+
 }
 ```
