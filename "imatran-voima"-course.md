@@ -35,7 +35,11 @@ https://vimeo.com/20412632
 
 http://www.loloysosaku.com/sound-sculptures/motors/
 
+http://mashable.com/2016/10/27/diffusion-choir-sculpture/#RBPZRtM6Oaqq
+
 http://www.aec.at/center/en/2014/09/02/food-simulator/
+
+http://www.city.ac.uk/news/2016/october/city-academic-tickles-the-taste-buds-with-new-device
 
 https://www.youtube.com/watch?v=tCUE8sa0z4I (5:36)
 
