@@ -1,0 +1,1 @@
+<img src="https://s18.postimg.org/bzl5cmpi1/homopolar_motor.jpg">
