@@ -28,5 +28,26 @@ else{
 }
 ```
 
->###Change the code so that led blinks when button is pressed
+>###Assignment: Change the code so that led blinks when button is pressed
 
+###Pushbutton + fading light
+
+```
+int led = 10;
+int fading = 0; //variable for fading led
+
+void setup() {
+pinMode(led, OUTPUT);
+}
+
+void loop() {
+for (fading = 0; fading <=255; fading+1){
+  analogWrite(led, fading);
+  delay(10);
+}
+for (fading = 255; fading > 0; fading-1){
+ analogWrite(led, fading);
+ delay(10); 
+}
+}
+```
