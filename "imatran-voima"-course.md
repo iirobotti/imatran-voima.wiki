@@ -12,8 +12,11 @@
 ###Technology constitutes background for our lives and shape our experiences.
 
 Douglas Rushkoff:
+
 Coding as engineering
+
 Coding as liberal arts
+
 Code as culture
 
 
