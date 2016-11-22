@@ -7,17 +7,15 @@
 - One plan of new piece (idea of what to reach, what is the piece about, which materials/components to use, where to find parts... etc). 
 
 >
->
->
 ###Technology constitutes background for our lives and shape our experiences.
 
 Douglas Rushkoff:
 
-Coding as engineering
+Coding as engineering -> Technology as engineering
 
-Coding as liberal arts
+Coding as liberal arts -> Technology as liberal arts
 
-Code as culture
+Code as culture -> Technology as culture
 
 
 
