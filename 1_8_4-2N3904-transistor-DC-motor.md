@@ -4,4 +4,6 @@ DC motor
 
 1N4001 diode
 
+270 ohm resistor
+
 <img src="https://cdn-learn.adafruit.com/assets/assets/000/002/346/original/learn_arduino_breadboard.jpg?1396782072">
