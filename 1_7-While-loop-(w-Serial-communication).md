@@ -22,6 +22,7 @@ while (x<=5) {     // Start while loop. Define it will be running while this con
     blink2(); //call for function2
     x=x+1;    //this is important! always add some value.
 }
+Serial.println("The Red LED is on");
 blink(); //after while loop play function "blink" once
 }
 
