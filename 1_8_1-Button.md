@@ -28,7 +28,8 @@ else{
 }
 ```
 
->###Assignment: Change the code so that led blinks when button is pressed
+>###Assignment: 1. Change the code so that led blinks when button is pressed
+>### 2. Create a system where another led is on when button is not pressed and another led goes on when button is pressed.
 
 ###Fading light
 
