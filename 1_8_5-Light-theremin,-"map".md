@@ -77,6 +77,7 @@ void loop()
 ```
 
 >###Assignment: Use servo that moves interaction with light
+Tip: use 10K ohm resistor connected to ldr
 
 ###map with led HIGH on specific light
 
