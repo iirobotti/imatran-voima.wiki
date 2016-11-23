@@ -72,11 +72,11 @@ void loop() {
   buttonstate = digitalRead(button); //luetaan komennolla digitalRead button pinnin (7) arvo ja maaritellaan sen olevan muuttujan arvo.
 
 if(buttonstate == HIGH){ //jos buttonstate arvo osoittautuu olevan HIGH, sytytetaan valo
- for (fading = 0; fading <=255; fading+1){
+ for (fading = 0; fading <=255; fading++){
   analogWrite(led, fading);
   delay(10);
 }
-for (fading = 255; fading > 0; fading-1){
+for (fading = 255; fading > 0; fading--){
  analogWrite(led, fading);
  delay(10); 
 } 
