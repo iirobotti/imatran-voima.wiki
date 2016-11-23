@@ -1,12 +1,14 @@
 Sometimes you want everything in the program to happen while a given condition is true. You can do this using a while loop. While loop can be used in similar ways to for loop.
 
 ```
+
 //VARIABLE
 int led =  10;
 int led2 = 9;
 
 void setup() {
   pinMode(led, OUTPUT); 
+  pinMode(led2, OUTPUT);
   Serial.begin(9600);      // open the serial port at 9600 bps
 } 
 
@@ -19,7 +21,8 @@ while (x<=5) {     // Start while loop. Define it will be running while this con
     Serial.println(x);
     blink2(); //call for function2
     x=x+1;    //this is important! always add some value.
-}      
+}
+blink(); //after while loop play function "blink" once
 }
 
 //FUNCTION
@@ -28,9 +31,6 @@ void blink() { //function for blink is declared here
   delay(1000);              
   digitalWrite(led, LOW);    
   delay(1000);
-  tone(2, 500);
-  delay(1000);
-  noTone(2);
 }
 
 void blink2(){
@@ -39,5 +39,6 @@ void blink2(){
   digitalWrite(led2, LOW);    
   delay(500);
 }
+
 ```
                        
