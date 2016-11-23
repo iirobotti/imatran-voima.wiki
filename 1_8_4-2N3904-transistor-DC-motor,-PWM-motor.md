@@ -26,3 +26,12 @@ void loop() {
 
 }
 ```
+
+###PWM motor
+
+```
+analogWrite(motorPin, speed); //motor needs to be connected to pwm pin. 
+
+```
+
+
