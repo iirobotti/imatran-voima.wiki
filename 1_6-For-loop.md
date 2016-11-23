@@ -1,4 +1,4 @@
-FOR command is used to do something certain amount. i.e. 5 times. We declare that by telling what value will the function get (and create a function), how many times something is done, and by creating the sentence which tells how counter works.  
+FOR command is used to do something certain amount. i.e. 5 times. We declare that by telling what value will the function get (and create a function), how many times something is done by defining how long the condition should be true, and by creating the sentence which tells how counter works.  
 
 for (int times=1; times<=5; times=times+1 ){
 
