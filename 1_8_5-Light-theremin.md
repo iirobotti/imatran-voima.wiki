@@ -1,4 +1,4 @@
-###Light theremin
+###Light theremin 1
 ```
 int ldr = 0;  // analog pin used to connect the potentiometer
 int val;    // variable to read the value from the analog pin
@@ -20,3 +20,22 @@ void loop()
   delay(15);
 }
 ```
+
+###Light theremin adafruit
+```
+int speakerPin = 12;
+int photocellPin = 0;
+ 
+void setup()
+{
+}
+ 
+void loop()
+{
+  int reading = analogRead(photocellPin);
+  int pitch = 100 + reading / 2;
+  tone(speakerPin, pitch);
+}
+```
+
+<img src="https://cdn-learn.adafruit.com/assets/assets/000/002/302/original/learn_arduino_fritzing2.jpg?1396781513">
