@@ -104,14 +104,16 @@ void blink() { //function for blink is declared here
 ### Code setup w Function and Variable
 ```
 //VARIABLE
-const int led =  10;
+int led =  10;
 
+//SETTING UP PINOUTS FOR ARDUINO TO WORK WITH
 void setup() {
   pinMode(led, OUTPUT); 
 }
 
+//THIS IS THE BASIC LOOP THAT RUNS
 void loop() {
-blink(); //call for fuction
+blink(); //call for function
 delay(1000);
 blink2();
 delay(1000);
@@ -125,6 +127,7 @@ void blink() { //function for blink is declared here
   delay(1000);
 }
 
+//FUNCTION 2
 void blink2() {
   digitalWrite(led, HIGH);  
   delay(500);              
