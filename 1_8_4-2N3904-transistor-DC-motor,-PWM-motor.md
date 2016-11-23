@@ -30,7 +30,7 @@ void loop() {
 ###PWM motor
 
 ```
-analogWrite(motorPin, speed); //motor needs to be connected to pwm pin. 
+analogWrite(motorPin, speed); //motor needs to be connected to pwm pin. Speed value between 0-255
 
 ```
 
