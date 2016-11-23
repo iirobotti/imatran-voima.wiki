@@ -34,4 +34,21 @@ analogWrite(motorPin, speed); //motor needs to be connected to pwm pin. Speed va
 
 ```
 
+###PWM code example
+```
+int motor = 3;
 
+void setup() {                
+  pinMode(motor, OUTPUT);     
+}
+
+
+void loop() {
+  
+  analogWrite(motor, 150);   // turn the motor on. Value between 0-255
+  delay(5000);               
+  digitalWrite(motor, 0);    
+  delay(1000);     
+
+}
+```
