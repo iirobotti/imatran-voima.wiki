@@ -7,3 +7,22 @@ DC motor
 270 ohm resistor
 
 <img src="https://cdn-learn.adafruit.com/assets/assets/000/002/346/original/learn_arduino_breadboard.jpg?1396782072">
+
+```
+
+int motor = 3;
+
+void setup() {                
+  pinMode(motor, OUTPUT);     
+}
+
+
+void loop() {
+  
+  digitalWrite(motor, HIGH);   // turn the motor on
+  delay(1000);               
+  digitalWrite(motor, LOW);    
+  delay(1000);     
+
+}
+```
