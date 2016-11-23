@@ -75,3 +75,39 @@ void loop()
   delay(100);
 }
 ```
+
+###map with led HIGH on specific light
+
+```
+int ldr = 0;  // analog pin used to connect the potentiometer
+int val;    // variable to read the value from the analog pin
+int summeri=12;
+int led = 13;
+
+void setup()
+
+{
+pinMode(summeri,OUTPUT);
+Serial.begin(9600);
+pinMode(led, OUTPUT);
+}
+
+
+void loop()
+
+{
+  val = analogRead(ldr);
+  val = map(val, 0, 1023, 0, 255); //map transforms 
+  tone(summeri, val); 
+  Serial.println(val); //"ln" writes val on new line
+  delay(100);
+  
+  if (val >= 100 && val <=120){ //here we declare that the led is HIGH when light value is between 100 & 120
+  digitalWrite(led, HIGH);
+}
+
+else{
+ digitalWrite(led, LOW); 
+}
+}
+```
