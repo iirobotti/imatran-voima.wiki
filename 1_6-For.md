@@ -3,7 +3,7 @@ FOR command is used to do something certain amount. i.e. 5 times. We declare tha
 for (int times=1; times<=5; times=times+1 ){
 
 
-function(); //call for fuction
+function(); //call for function
 
 
 }
@@ -20,19 +20,20 @@ void setup() {
 
 void loop() {
   for (int times=1; times<=5; times=times+1 ){
-blink(); //call for fuction
+blink(); //call for function 5 times
 }
-blink2();
+blink2(); //call for function2 after FOR command is done
 }
 
 //FUNCTION
-void blink() { //function for blink is declared here
+void blink() { 
   digitalWrite(led, HIGH);  
   delay(1000);              
   digitalWrite(led, LOW);    
   delay(1000);
 }
 
+//FUNCTION2
 void blink2(){
   digitalWrite(led2, HIGH);  
   delay(500);              
