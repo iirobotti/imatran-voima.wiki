@@ -7,6 +7,7 @@ int led2 = 9;
 
 void setup() {
   pinMode(led, OUTPUT); 
+  Serial.begin(9600);      // open the serial port at 9600 bps
 } 
 
 
