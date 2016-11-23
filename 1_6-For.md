@@ -1,3 +1,14 @@
+FOR command is used to do something certain amount. i.e. 5 times. We declare that by telling what value will the function get (and create a function), how many times something is done, and we create the sentence which tells how counter works.  
+
+for (int times=1; times<=5; times=times+1 ){
+
+
+function(); //call for fuction
+
+
+}
+
+
 ```
 //VARIABLE
 const int led =  10;
