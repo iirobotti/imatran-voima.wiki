@@ -42,11 +42,11 @@ pinMode(led, OUTPUT);
 }
 
 void loop() {
-for (fading = 0; fading <=255; fading+1){ //++?
+for (fading = 0; fading <=255; fading++){
   analogWrite(led, fading);
   delay(10);
 }
-for (fading = 255; fading > 0; fading-1){ //--?
+for (fading = 255; fading > 0; fading--){
  analogWrite(led, fading);
  delay(10); 
 }
