@@ -1,3 +1,7 @@
+Never connect DC motor straight to Arduino digital pins. To use DC motor, you always need a transistor. Good transistors are 2N3904 or 2N2222.
+
+You need:
+
 DC motor
 
 2N3904 (200mA) or 2N222 (1A) transistor
