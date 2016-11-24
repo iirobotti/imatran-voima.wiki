@@ -11,12 +11,11 @@ You need:
 
 -2N3904 transistor (if using small dc motor)
 
--2 x 220 ohm resistors (brown, black, red)
+-2 x 1 K ohm resistors (brown, black, red)
 
 -diode
 
-
-
+<img src="https://s12.postimg.org/hyck628wt/ldr_motor_system.jpg">
 
 ```
 int ldr = A0;  // analog pin used to connect the potentiometer
@@ -47,3 +46,9 @@ else{
 }
 }
 ```
+
+Note that this project is actually two familiar setups together: ldr measurement and dc motor
+
+<img src="https://s12.postimg.org/58d5gdly5/ldr_measure.jpg">
+
+<img src="https://s12.postimg.org/l0gm7ua9p/dc_motor_transistor.jpg">
