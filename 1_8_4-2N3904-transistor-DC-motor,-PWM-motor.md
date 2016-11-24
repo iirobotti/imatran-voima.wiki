@@ -29,6 +29,10 @@ void loop() {
 
 ###PWM motor
 
+With PWM (pulse width modulation) you can change the speed of your DC motor. It works only with PWM pins (digital pins 11,10,9,6,5,3). You can edit the speed by changing the value of pwm signal (from 0 to 255).
+
+PWM is created with analogWrite command.
+
 ```
 analogWrite(motorPin, speed); //motor needs to be connected to pwm pin. Speed value between 0-255
 
