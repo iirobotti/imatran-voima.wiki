@@ -6,7 +6,7 @@ DC motor
 
 270 ohm resistor
 
-<img src="https://cdn-learn.adafruit.com/assets/assets/000/002/346/original/learn_arduino_breadboard.jpg?1396782072">
+<img src="https://s12.postimg.org/l0gm7ua9p/dc_motor_transistor.jpg">
 
 ```
 
