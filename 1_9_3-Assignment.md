@@ -6,7 +6,7 @@ Prepare a short presentation (pictures, text, drawings/scetches...)
 
 >What materials you are going to use?
 
->Why did you choose to do this? (i.e. what to tell, what to show, why piece matters?)
+>Why did you choose to do this? (i.e. the idea to work with, what to tell, what to show, why piece matters?)
 
 >###Build a prototype using Arduino/Trinket microcotroller
 
@@ -23,7 +23,7 @@ Prepare a short presentation (pictures, text, drawings/scetches...)
 
 >What materials you are going to use?
 
->Why did you choose to do this? (i.e. what to tell, what to show, why piece matters?)
+>Why did you choose to do this? (i.e. the idea to work with, what to tell, what to show, why piece matters?)
 
 ##Go beyond your skills. Remember that in the end, you know how to build your piece only by practice. But you need some point to try to reach, eventhough outcome would be something completely different.
 
