@@ -20,7 +20,7 @@ DC motor
 
 1N4001 diode
 
-270 ohm resistor
+100 ohm resistor
 
 <img src="https://s12.postimg.org/l0gm7ua9p/dc_motor_transistor.jpg">
 
