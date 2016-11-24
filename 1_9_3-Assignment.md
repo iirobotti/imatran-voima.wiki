@@ -4,7 +4,7 @@ Prepare a short presentation (pictures, text, drawings/scetches...)
 
 >Tell about inspiration, influence
 
->What materials you are going to use?
+>What materials you are going to use and how? What´s the shape like going to be?
 
 >Why did you choose to do this? (i.e. the idea to work with, what to tell, what to show, why piece matters?)
 
@@ -21,7 +21,7 @@ Prepare a short presentation (pictures, text, drawings/scetches...)
 
 >Tell about inspiration, influence
 
->What materials you are going to use?
+>What materials you are going to use? What would the shape be like?
 
 >Why did you choose to do this? (i.e. the idea to work with, what to tell, what to show, why piece matters?)
 
