@@ -1,9 +1,9 @@
-Never connect DC motor straight to Arduino digital pins. To use DC motor, you always need a transistor. Good transistors are 2N3904 or 2N2222. Transistor works as a switch. 
+Never connect DC motor straight to Arduino digital pins. To use DC motor, you always need a transistor. Good transistors for this purpose are 2N3904 or 2N2222. Transistor works as a switch. 
 
 Transistor has three legs **Emitter, Base, Connector**.
 <img src="http://i2.wp.com/makezine.com/wp-content/uploads/2014/09/img_20140930_104431_detail_letters.jpg?w=620">
 
-**When Base gets _control current_ from digital pin, it connects Collector and Emitter. It works as a electronical switch.
+**When Base gets _control current_ from digital pin, it connects Collector and Emitter. It works as a electronical switch.**
 
 Here’s a picture of a 2N3904 in a breadboard, with the leads indicated:
 <img src="http://i1.wp.com/makezine.com/wp-content/uploads/2014/09/img_20140930_102920_detail_letters.jpg?w=620">
