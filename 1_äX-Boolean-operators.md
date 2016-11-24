@@ -1,3 +1,6 @@
+
+https://www.arduino.cc/en/Reference/Boolean
+
 True only if both operands are true, e.g.
 ```
 if (digitalRead(2) == HIGH  && digitalRead(3) == HIGH) { // read two switches 
