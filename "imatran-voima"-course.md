@@ -49,6 +49,38 @@ http://www.niklasroy.com/project/142/roboter_reiniger
 
 https://www.facebook.com/5000m2/videos/1663433377255712/
 
+---
+
+http://www.joan-miro.net/harlequins-carnival.jsp#prettyPhoto[image1]/0/
+
+https://www.youtube.com/watch?v=GmrDEX4P5l8
+
+http://sevenmagicmountains.com/timeline_events/study-for-an-end-of-the-world-no-2/
+
+https://www.youtube.com/watch?v=FZpEYLa9PGs
+
+https://www.youtube.com/watch?v=tCUE8sa0z4I
+
+https://www.youtube.com/watch?v=vds6z9HzgaY
+
+https://www.youtube.com/watch?v=IGfkdGJJALA
+
+https://vimeo.com/usergronlundnisunen/videos/page:3/sort:date
+
+https://www.facebook.com/5000m2/videos/1663433377255712/
+
+https://www.google.fi/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=strandbees
+
+https://www.instagram.com/p/xdO58almHE/
+
+https://www.instagram.com/p/BNM40vnAUA-/?tagged=olegtron
+
+http://www.deweyhagborg.com/projects/stranger-visions
+
+http://www.loloysosaku.com/sound-sculptures/-/
+
+https://vimeo.com/user7691221
+
 
 
 
